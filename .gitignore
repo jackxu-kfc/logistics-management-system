@@ -1,0 +1,20 @@
+# 个人文件
+郭一焜简历.pdf
+
+# IDE 配置
+.vs/
+.vscode/
+
+# 编译产物
+*.exe
+*.pdb
+*.obj
+*.o
+
+# 备份文件
+*.bak
+
+# 运行时数据文件（文本持久化生成）
+accounts.txt
+parcels.txt
+counter.txt
